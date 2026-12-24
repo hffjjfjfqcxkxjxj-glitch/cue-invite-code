@@ -1,5 +1,9 @@
 # Cue Invite Code: SPUH9
 
+**Cue invite code: SPUH9 — 10 uses remaining / 还剩 10 次。**
+
+Note: official help says new users may now register without a code; the code may unlock referral/Plus benefits per the app. 官方帮助称新用户现在可能无需邀请码即可注册；邀请码可能按应用规则解锁推荐/Plus 权益。
+
 Cue is a personal AI agent. It can actually make phone calls for you: book a restaurant, request a refund, check a flight-change fee. It also handles email and everyday tasks.
 
 Join with my invite code and get one free usage-limit reset. Both sides get one.
